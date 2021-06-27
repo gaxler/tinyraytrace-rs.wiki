@@ -1,7 +1,8 @@
 ## How I imagine it?
 A ray is a line, so projecting the center of the sphere onto a line can tell us if the line intersect with the sphere. If the distance to the projection is `<= radius`, we know that ray and sphere intersect.
 
-`bool ray_sphere_intersect(const vec3 &orig, const vec3 &dir, const Sphere &s, float &t0) {
+`cpp
+bool ray_sphere_intersect(const vec3 &orig, const vec3 &dir, const Sphere &s, float &t0) {
     vec3 L = s.center - orig;
     float tca = L*dir;
     float d2 = L*L - tca*tca;
